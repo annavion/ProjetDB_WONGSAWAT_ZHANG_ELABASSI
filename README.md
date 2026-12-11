@@ -31,7 +31,7 @@ Chaque entité a un identifiant simple et des attributs simples. Dans chaque ent
 Règles qu'on ne peut pas représenter dans le MCD
 Elles seront vérifiées lors de l'implémentation de la base (contraintes SQL ou requêtes) :
 
--“rôle” vaut seulement “joueur” ou “organisateur”.
+-Le "rôle” vaut seulement “joueur” ou “organisateur”.
 - Seuls les joueurs fondent une équipe, rejoignent une équipe et soumettent des flags. Seuls les organisateurs créent des événements et des épreuves et disqualifient une équipe.
 - Le capitaine fait partie de son équipe, et une équipe a au maximum 5 membres.
 - Une équipe ne peut s'inscrire qu'une seule fois à un même événement.
