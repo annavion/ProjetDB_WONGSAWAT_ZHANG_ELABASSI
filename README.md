@@ -5,14 +5,17 @@
 Sujet n°1 : CTF Outil utilisé : Looping
 
 Sujet :
+
 Nous avons choisi le sujet « Capture The Flag (CTF) ». Notre objectif est de concevoir une base de données pour gérer les participants, les équipes, les événements, les épreuves et leurs tentatives de résolution.
 
 Modèle conceptuel de données :
+
 Nous avons réalisé notre MCD avec Looping. Il représente les entités, leurs attributs et identifiants, les associations et leurs cardinalités. Nous avons organisé les données pour éviter les répétitions et respecter la troisième forme normale (3FN).
 
 MCD du projet CTF
 
 Choix de modélisation :
+
 Nous avons séparé les participants, les équipes, les événements et les épreuves afin que chaque entité regroupe les informations qui lui sont propres.
 
 Les joueurs et les organisateurs ont exactement les mêmes informations (pseudo, email, mot de passe haché, date d'inscription, pays). Nous avons donc gardé une seule entité 'Participant' avec un attribut 'rôle' (joueur ou organisateur), plutôt que deux entités qui répéteraient les mêmes attributs. Un participant n'a qu'un seul rôle, et le pseudo et l'email restent uniques pour tout le monde.
