@@ -4,7 +4,7 @@ Groupe : Elisa ZHANG / Anna WONGSAWAT / Ihssene EL ABASSI
 
 Sujet n°1 : CTF Outil utilisé : Looping
 
-Sujet
+*Sujet*
 Nous avons choisi le sujet « Capture The Flag (CTF) ». Notre objectif est de concevoir une base de données pour gérer les participants, les équipes, les événements, les épreuves et leurs tentatives de résolution.
 
 Modèle conceptuel de données
